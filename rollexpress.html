@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#170a1e">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>РОЛЛ-ЭКСПРЕСС: Империя вкуса</title>
+<title>袪袨袥袥-协袣小袩袪袝小小: 袠屑锌械褉懈褟 胁泻褍褋邪</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none}
@@ -30,7 +30,7 @@ body::after{
 }
 #app{position:relative;z-index:1;display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:520px;margin:0 auto;overflow:hidden}
 
-/* ---------- ШАПКА ---------- */
+/* ---------- 楔袗袩袣袗 ---------- */
 header{flex:none;display:flex;align-items:center;gap:7px;padding:calc(8px + env(safe-area-inset-top)) 10px 7px}
 .brand{display:flex;align-items:center;gap:6px;min-width:0;flex:1}
 .brand span{font-size:clamp(15px,4.2vw,18px);line-height:1;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}
@@ -46,7 +46,7 @@ header{flex:none;display:flex;align-items:center;gap:7px;padding:calc(8px + env(
   box-shadow:0 0 0 2px #0e0512,0 3px 0 #120716,0 6px 12px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .12s}
 .iconBtn:active{transform:translateY(2px)}
 
-/* ---------- ОСНОВА ---------- */
+/* ---------- 袨小袧袨袙袗 ---------- */
 main{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:2px 10px 10px;scrollbar-width:none}
 main::-webkit-scrollbar{display:none}
 .sc{display:none}
@@ -58,7 +58,7 @@ main::-webkit-scrollbar{display:none}
   background:linear-gradient(180deg,#fff8e2,#ffd166 60%,#ffab2e);-webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 1px 0 rgba(60,20,0,.75))}
 
-/* ---------- НАВИГАЦИЯ ---------- */
+/* ---------- 袧袗袙袠袚袗笑袠携 ---------- */
 nav{flex:none;display:flex;gap:3px;padding:6px 6px calc(6px + env(safe-area-inset-bottom));
   background:linear-gradient(180deg,#2c1234,#180a1e);border-radius:24px 24px 0 0;
   box-shadow:0 -1px 0 rgba(255,201,77,.35),0 -8px 26px rgba(0,0,0,.55);
@@ -72,7 +72,7 @@ nav button .dot{position:absolute;top:2px;right:16%;width:8px;height:8px;border-
 nav button .dot.on{display:block}
 @keyframes dotPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.28)}}
 
-/* ---------- СТОЛ ---------- */
+/* ---------- 小孝袨袥 ---------- */
 #scBoard.on{display:flex;flex-direction:column;height:100%;gap:5px;animation:none}
 .boardWrap{flex:1 1 auto;min-height:0;display:grid;place-items:center;position:relative}
 .boardWrap::before{
@@ -122,7 +122,7 @@ nav button .dot.on{display:block}
   background:linear-gradient(160deg,#38203f,#241029);
   box-shadow:0 0 0 2px #0e0512,0 3px 0 #170b1c,0 6px 10px rgba(0,0,0,.45),inset 0 2px 8px rgba(0,0,0,.6),inset 0 -2px 4px rgba(160,110,200,.3)}
 .plate.closed::before{opacity:.25;background:radial-gradient(50% 34% at 34% 16%,rgba(255,255,255,.5),transparent 70%)}
-.plate.closed::after{content:'🔒';display:flex;align-items:center;justify-content:center;font-size:clamp(10px,3.1vw,14px);opacity:.55;inset:14%;box-shadow:inset 0 0 0 2px rgba(180,140,220,.4);border:1px dashed rgba(180,140,220,.35)}
+.plate.closed::after{content:'馃敀';display:flex;align-items:center;justify-content:center;font-size:clamp(10px,3.1vw,14px);opacity:.55;inset:14%;box-shadow:inset 0 0 0 2px rgba(180,140,220,.4);border:1px dashed rgba(180,140,220,.35)}
 .plate .slot{position:absolute;inset:4%;border-radius:50%;display:flex;align-items:center;justify-content:center;overflow:visible;transition:opacity .15s,transform .15s}
 .plate .slot svg{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 4px 3px rgba(38,10,24,.55)) drop-shadow(0 1px 1px rgba(38,10,24,.4))}
 .plate .pmul{position:absolute;left:0;right:0;bottom:3%;text-align:center;font-style:normal;font-size:clamp(7px,2vw,9.5px);font-weight:900;color:#7a4a12;letter-spacing:.2px;text-shadow:0 1px 0 rgba(255,255,255,.85);pointer-events:none;z-index:2}
@@ -151,7 +151,7 @@ nav button .dot.on{display:block}
 .dragRoll{position:fixed;left:0;top:0;pointer-events:none;will-change:transform;filter:drop-shadow(0 16px 12px rgba(0,0,0,.55)) drop-shadow(0 0 14px rgba(255,190,90,.35))}
 .dragRoll svg{width:100%;height:100%;display:block}
 
-/* ---------- ЛЕНТА ПОКУПКИ ---------- */
+/* ---------- 袥袝袧孝袗 袩袨袣校袩袣袠 ---------- */
 .strip{display:grid;grid-template-columns:30px minmax(0,1fr) 30px;align-items:center;gap:5px;margin-top:2px}
 .strip .arrow{border:none;background:linear-gradient(180deg,#4a2452,#2a1230);color:#ffd166;font-size:19px;font-family:inherit;border-radius:14px;min-height:74px;line-height:1;
   box-shadow:0 0 0 2px #0e0512,0 3px 0 #120716,0 6px 12px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.14);transition:transform .12s}
@@ -173,7 +173,7 @@ nav button .dot.on{display:block}
 .card .lock small{font-size:clamp(7px,2vw,8.5px);line-height:1.1;color:#9c7dad;font-weight:800}
 .card .lock.off{display:none}
 
-/* ---------- КНОПКИ ---------- */
+/* ---------- 袣袧袨袩袣袠 ---------- */
 .btn{font-family:inherit;font-weight:900;color:#fff;border:none;border-radius:999px;padding:12px 16px;font-size:clamp(12px,3.4vw,14px);min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:5px;line-height:1.1;
   background:linear-gradient(180deg,#5ff0b0,#12c184);color:#04301f;
   box-shadow:0 0 0 2px #07241a,0 5px 0 #0a7d56,0 11px 18px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.55);
@@ -191,7 +191,7 @@ nav button .dot.on{display:block}
 .btnRow{display:flex;gap:7px;margin-top:5px}
 .btnRow .btn{flex:1}
 
-/* ---------- РОЛЛ ДНЯ ---------- */
+/* ---------- 袪袨袥袥 袛袧携 ---------- */
 .dailyBox{display:flex;flex-direction:column;align-items:center;gap:10px;padding:2px 0 8px}
 #dailyPlate{width:min(56vw,220px);aspect-ratio:1;border-radius:50%;position:relative;display:flex;align-items:center;justify-content:center;
   background:radial-gradient(circle at 40% 28%,#fffdf4 0%,#fdf4e2 30%,#f8e7c8 58%,#eed9b0 82%,#dcbf8d 100%);
@@ -208,7 +208,7 @@ nav button .dot.on{display:block}
 #paper.on{display:block;transform:scale(1);opacity:1}
 #paper b{color:#b06a12}
 
-/* ---------- КОЛЕСО ---------- */
+/* ---------- 袣袨袥袝小袨 ---------- */
 .wheelBox{display:flex;flex-direction:column;align-items:center;gap:10px;padding-bottom:8px}
 #wheelWrap{position:relative;width:min(84vw,330px);aspect-ratio:1;border-radius:50%;padding:9px;
   background:radial-gradient(circle at 50% 40%,#4a2152,#240f2b 76%);
@@ -222,7 +222,7 @@ nav button .dot.on{display:block}
 .confetti{position:fixed;width:9px;height:9px;border-radius:2px;pointer-events:none;z-index:95;animation:conf .95s ease-out forwards}
 @keyframes conf{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--tx),var(--ty)) rotate(var(--rot))}}
 
-/* ---------- МАГАЗИН ---------- */
+/* ---------- 袦袗袚袗袟袠袧 ---------- */
 .sec{background:linear-gradient(180deg,#341838,#24102a);border-radius:22px;box-shadow:0 0 0 2px #140818,0 8px 18px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.1);padding:11px 12px 12px;margin-bottom:9px;position:relative;overflow:hidden}
 .sec::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,#ffd166,#ff7a3d);opacity:.85}
 .sec.mint::before{background:linear-gradient(180deg,#5ff0b0,#0fa97a)}
@@ -245,7 +245,7 @@ nav button .dot.on{display:block}
 .pUp.locked{background:linear-gradient(180deg,#2c1832,#1e0f22);box-shadow:0 0 0 2px #12060f;cursor:default;opacity:.8}
 .pUp.locked .m{color:#7d6290;font-size:clamp(11px,3vw,13px)}
 
-/* ---------- КОЛЛЕКЦИЯ ---------- */
+/* ---------- 袣袨袥袥袝袣笑袠携 ---------- */
 #collGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
 .collIt{background:linear-gradient(180deg,#3a1a42,#25102b);border-radius:17px;padding:7px 3px 8px;text-align:center;
   box-shadow:0 0 0 2px #150819,0 4px 0 #12060f,0 8px 14px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.1);transition:transform .2s;min-width:0}
@@ -259,7 +259,7 @@ nav button .dot.on{display:block}
 .progress{height:13px;border-radius:999px;background:#1b0c21;box-shadow:inset 0 2px 5px rgba(0,0,0,.7),0 0 0 1px rgba(255,201,77,.25);overflow:hidden;margin:2px 0 11px}
 .progress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#ff2f7d,#ffc93c,#25d0a0,#7b39e0);box-shadow:0 0 10px rgba(255,200,80,.8);transition:width .55s cubic-bezier(.3,1.4,.5,1);min-width:0}
 
-/* ---------- МОДАЛКИ / ТОСТ ---------- */
+/* ---------- 袦袨袛袗袥袣袠 / 孝袨小孝 ---------- */
 #overlay{position:fixed;inset:0;background:rgba(10,2,16,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:60;padding:18px}
 #overlay.show{display:flex;animation:fadeIn .22s both}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
@@ -277,7 +277,7 @@ nav button .dot.on{display:block}
 #toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 #toast .coinI{vertical-align:-.14em}
 
-/* ---------- СТАРТОВЫЙ ЭКРАН ---------- */
+/* ---------- 小孝袗袪孝袨袙蝎袡 协袣袪袗袧 ---------- */
 .start{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:26px 20px;overflow:hidden;text-align:center;
   background:
    radial-gradient(48% 34% at 18% 8%,rgba(255,45,120,.55) 0,transparent 66%),
@@ -328,110 +328,110 @@ nav button .dot.on{display:block}
   <div class="deco" data-deco="17" style="width:78px;height:78px;bottom:8%;right:-4%;--r:-10deg;animation-delay:-3.1s"></div>
   <div class="deco" data-deco="30" style="width:68px;height:68px;top:44%;right:2%;opacity:.7;--r:18deg;animation-delay:-1.1s"></div>
   <div class="start-inner">
-    <div class="start-kicker">🍣 свежие роллы каждый день</div>
-    <h1 class="start-title">РОЛЛ-ЭКСПРЕСС</h1>
-    <div class="start-sub">империя вкуса</div>
-    <button class="start-btn" id="startBtn">Начать игру</button>
-    <div class="start-foot">перетаскивай • соединяй • собирай сеты</div>
+    <div class="start-kicker">馃崳 褋胁械卸懈械 褉芯谢谢褘 泻邪卸写褘泄 写械薪褜</div>
+    <h1 class="start-title">袪袨袥袥-协袣小袩袪袝小小</h1>
+    <div class="start-sub">懈屑锌械褉懈褟 胁泻褍褋邪</div>
+    <button class="start-btn" id="startBtn">袧邪褔邪褌褜 懈谐褉褍</button>
+    <div class="start-foot">锌械褉械褌邪褋泻懈胁邪泄 鈥� 褋芯械写懈薪褟泄 鈥� 褋芯斜懈褉邪泄 褋械褌褘</div>
   </div>
 </div>
 
 <div id="app">
   <header>
-    <div class="brand"><span>🍣</span><b>РОЛЛ-ЭКСПРЕСС</b></div>
+    <div class="brand"><span>馃崳</span><b>袪袨袥袥-协袣小袩袪袝小小</b></div>
     <div class="wallet">
       <div class="coins" id="coins">0</div>
-      <div class="ipm" id="ipm">доход: 0/мин</div>
+      <div class="ipm" id="ipm">写芯褏芯写: 0/屑懈薪</div>
     </div>
-    <button id="fsBtn" class="iconBtn" title="Полный экран">⛶</button>
+    <button id="fsBtn" class="iconBtn" title="袩芯谢薪褘泄 褝泻褉邪薪">鉀�</button>
   </header>
 
   <main id="main">
-    <!-- СТОЛ -->
+    <!-- 小孝袨袥 -->
     <div class="sc on" id="scBoard">
-      <div class="hint" id="boardHint">Тяни ролл пальцем на любую тарелку. Опусти на такой же — сольются <b>✨</b></div>
+      <div class="hint" id="boardHint">孝褟薪懈 褉芯谢谢 锌邪谢褜褑械屑 薪邪 谢褞斜褍褞 褌邪褉械谢泻褍. 袨锌褍褋褌懈 薪邪 褌邪泻芯泄 卸械 鈥� 褋芯谢褜褞褌褋褟 <b>鉁�</b></div>
       <div class="boardWrap"><div id="board"></div></div>
       <div class="strip">
-        <button class="arrow" id="prevBtn" aria-label="Назад">‹</button>
+        <button class="arrow" id="prevBtn" aria-label="袧邪蟹邪写">鈥�</button>
         <div id="cards"></div>
-        <button class="arrow" id="nextBtn" aria-label="Вперёд">›</button>
+        <button class="arrow" id="nextBtn" aria-label="袙锌械褉褢写">鈥�</button>
       </div>
-      <div class="hint">На дорогой тарелке ролл приносит больше. <b>🔒</b> — вид ещё не открыт</div>
+      <div class="hint">袧邪 写芯褉芯谐芯泄 褌邪褉械谢泻械 褉芯谢谢 锌褉懈薪芯褋懈褌 斜芯谢褜褕械. <b>馃敀</b> 鈥� 胁懈写 械褖褢 薪械 芯褌泻褉褘褌</div>
       <div class="btnRow">
-        <button class="btn alt" id="sellBtn">🗑 Продажа: выкл</button>
+        <button class="btn alt" id="sellBtn">馃棏 袩褉芯写邪卸邪: 胁褘泻谢</button>
       </div>
     </div>
 
-    <!-- РОЛЛ ДНЯ -->
+    <!-- 袪袨袥袥 袛袧携 -->
     <div class="sc" id="scDaily">
-      <h2 class="scTitle">🎁 Ролл дня</h2>
+      <h2 class="scTitle">馃巵 袪芯谢谢 写薪褟</h2>
       <div class="dailyBox">
-        <div id="dailyPlate"><div id="dailyRoll"></div><div id="chop">🥢</div></div>
-        <button class="btn gold" id="dailyBtn">Взять ролл палочками 🥢</button>
+        <div id="dailyPlate"><div id="dailyRoll"></div><div id="chop">馃ア</div></div>
+        <button class="btn gold" id="dailyBtn">袙蟹褟褌褜 褉芯谢谢 锌邪谢芯褔泻邪屑懈 馃ア</button>
         <div id="paper"></div>
         <div class="hint" id="dailyTimer"></div>
       </div>
     </div>
 
-    <!-- КОЛЕСО -->
+    <!-- 袣袨袥袝小袨 -->
     <div class="sc" id="scWheel">
-      <h2 class="scTitle">🎡 Колесо фортуны</h2>
+      <h2 class="scTitle">馃帯 袣芯谢械褋芯 褎芯褉褌褍薪褘</h2>
       <div class="wheelBox">
         <div id="wheelWrap">
           <canvas id="wheelCv" width="680" height="680"></canvas>
           <div id="pointer"><svg viewBox="0 0 40 48"><path d="M20 46 L7 21 A15 15 0 1 1 33 21 Z" fill="#ffc93c" stroke="#4a2800" stroke-width="4" stroke-linejoin="round"/><circle cx="20" cy="18" r="5.4" fill="#fff8e0"/></svg></div>
         </div>
-        <button class="btn gold" id="spinBtn" style="min-width:210px">Крутить колесо 🎡</button>
+        <button class="btn gold" id="spinBtn" style="min-width:210px">袣褉褍褌懈褌褜 泻芯谢械褋芯 馃帯</button>
         <div class="hint" id="wheelTimer"></div>
       </div>
     </div>
 
-    <!-- МАГАЗИН -->
+    <!-- 袦袗袚袗袟袠袧 -->
     <div class="sc" id="scShop">
-      <h2 class="scTitle">🛒 Магазин</h2>
+      <h2 class="scTitle">馃洅 袦邪谐邪蟹懈薪</h2>
       <div class="sec mint">
-        <h3>🍽 Тарелки — множители дохода</h3>
-        <p>Каждая тарелка усиливает доход лежащего на ней ролла. На дорогих тарелках выгоднее держать самый дорогой ролл!</p>
+        <h3>馃嵔 孝邪褉械谢泻懈 鈥� 屑薪芯卸懈褌械谢懈 写芯褏芯写邪</h3>
+        <p>袣邪卸写邪褟 褌邪褉械谢泻邪 褍褋懈谢懈胁邪械褌 写芯褏芯写 谢械卸邪褖械谐芯 薪邪 薪械泄 褉芯谢谢邪. 袧邪 写芯褉芯谐懈褏 褌邪褉械谢泻邪褏 胁褘谐芯写薪械械 写械褉卸邪褌褜 褋邪屑褘泄 写芯褉芯谐芯泄 褉芯谢谢!</p>
         <div id="plateShop"></div>
       </div>
       <div class="sec pink">
-        <h3>🍴 Расширение стола</h3>
-        <p>Первые 9 тарелок бесплатные.</p>
-        <button class="btn wide" id="expBtn">Купить тарелку</button>
+        <h3>馃嵈 袪邪褋褕懈褉械薪懈械 褋褌芯谢邪</h3>
+        <p>袩械褉胁褘械 9 褌邪褉械谢芯泻 斜械褋锌谢邪褌薪褘械.</p>
+        <button class="btn wide" id="expBtn">袣褍锌懈褌褜 褌邪褉械谢泻褍</button>
       </div>
       <div class="sec peach">
-        <h3>🥫 Соус-апгрейд <span class="lvlChip" id="sauLvl"></span></h3>
-        <p>+8% монет с каждого мержа за уровень.</p>
-        <button class="btn wide" id="sauBtn">Улучшить соус</button>
+        <h3>馃カ 小芯褍褋-邪锌谐褉械泄写 <span class="lvlChip" id="sauLvl"></span></h3>
+        <p>+8% 屑芯薪械褌 褋 泻邪卸写芯谐芯 屑械褉卸邪 蟹邪 褍褉芯胁械薪褜.</p>
+        <button class="btn wide" id="sauBtn">校谢褍褔褕懈褌褜 褋芯褍褋</button>
       </div>
       <div class="sec lav">
-        <h3>👨‍🍳 Кухня <span class="lvlChip" id="kitLvl"></span></h3>
-        <p>Каждый уровень повышает уровень подарка из Ролла дня.</p>
-        <button class="btn wide" id="kitBtn">Улучшить кухню</button>
+        <h3>馃懆鈥嶐煃� 袣褍褏薪褟 <span class="lvlChip" id="kitLvl"></span></h3>
+        <p>袣邪卸写褘泄 褍褉芯胁械薪褜 锌芯胁褘褕邪械褌 褍褉芯胁械薪褜 锌芯写邪褉泻邪 懈蟹 袪芯谢谢邪 写薪褟.</p>
+        <button class="btn wide" id="kitBtn">校谢褍褔褕懈褌褜 泻褍褏薪褞</button>
       </div>
     </div>
 
-    <!-- КОЛЛЕКЦИЯ -->
+    <!-- 袣袨袥袥袝袣笑袠携 -->
     <div class="sc" id="scColl">
-      <h2 class="scTitle">📖 Коллекция <span id="collCnt" style="color:#ff8fba"></span></h2>
+      <h2 class="scTitle">馃摉 袣芯谢谢械泻褑懈褟 <span id="collCnt" style="color:#ff8fba"></span></h2>
       <div class="progress"><i id="collBar" style="width:0%"></i></div>
       <div id="collGrid"></div>
       <div class="sec lav">
-        <h3>💾 Резервная копия прогресса</h3>
-        <p>Скопируй код и сохрани в заметках — по нему прогресс восстановится на любом телефоне.</p>
-        <button class="btn alt wide" id="copySave">Скопировать код сохранения</button>
-        <button class="btn alt wide" id="loadSave">Загрузить из кода</button>
-        <button class="btn pink wide" id="resetSave">Сбросить прогресс</button>
+        <h3>馃捑 袪械蟹械褉胁薪邪褟 泻芯锌懈褟 锌褉芯谐褉械褋褋邪</h3>
+        <p>小泻芯锌懈褉褍泄 泻芯写 懈 褋芯褏褉邪薪懈 胁 蟹邪屑械褌泻邪褏 鈥� 锌芯 薪械屑褍 锌褉芯谐褉械褋褋 胁芯褋褋褌邪薪芯胁懈褌褋褟 薪邪 谢褞斜芯屑 褌械谢械褎芯薪械.</p>
+        <button class="btn alt wide" id="copySave">小泻芯锌懈褉芯胁邪褌褜 泻芯写 褋芯褏褉邪薪械薪懈褟</button>
+        <button class="btn alt wide" id="loadSave">袟邪谐褉褍蟹懈褌褜 懈蟹 泻芯写邪</button>
+        <button class="btn pink wide" id="resetSave">小斜褉芯褋懈褌褜 锌褉芯谐褉械褋褋</button>
       </div>
     </div>
   </main>
 
   <nav>
-    <button data-sc="scBoard" class="act"><span>🍣</span>Стол<div class="dot" id="dotBoard"></div></button>
-    <button data-sc="scDaily"><span>🎁</span>Ролл дня<div class="dot" id="dotDaily"></div></button>
-    <button data-sc="scWheel"><span>🎡</span>Колесо<div class="dot" id="dotWheel"></div></button>
-    <button data-sc="scShop"><span>🛒</span>Магазин</button>
-    <button data-sc="scColl"><span>📖</span>Коллекция</button>
+    <button data-sc="scBoard" class="act"><span>馃崳</span>小褌芯谢<div class="dot" id="dotBoard"></div></button>
+    <button data-sc="scDaily"><span>馃巵</span>袪芯谢谢 写薪褟<div class="dot" id="dotDaily"></div></button>
+    <button data-sc="scWheel"><span>馃帯</span>袣芯谢械褋芯<div class="dot" id="dotWheel"></div></button>
+    <button data-sc="scShop"><span>馃洅</span>袦邪谐邪蟹懈薪</button>
+    <button data-sc="scColl"><span>馃摉</span>袣芯谢谢械泻褑懈褟</button>
   </nav>
 
   <div id="dragLayer"></div>
@@ -439,13 +439,13 @@ nav button .dot.on{display:block}
   <div id="overlay"><div id="modal">
     <h3 id="modalTitle"></h3><div id="modalBody"></div>
     <textarea id="saveTa" style="display:none"></textarea>
-    <button class="mbtn" id="modalOk">ОК</button>
+    <button class="mbtn" id="modalOk">袨袣</button>
   </div></div>
 </div>
 <script>
 'use strict';
 /* ============================================================
-   АРТ: 20 роллов + 10 сетов — «дорогой кавай» на тёмном столе
+   袗袪孝: 20 褉芯谢谢芯胁 + 10 褋械褌芯胁 鈥� 芦写芯褉芯谐芯泄 泻邪胁邪泄禄 薪邪 褌褢屑薪芯屑 褋褌芯谢械
    ============================================================ */
 var INK='#2a1620', INK2='#0f0710';
 function R2(v){return Math.round(v*100)/100;}
@@ -479,7 +479,7 @@ function wavy(cx,y,span,amp,color,w,op){
   var h=span/2;
   return '<path d="M'+R2(cx-h)+' '+R2(y)+'q'+R2(h*.5)+' '+R2(-amp)+' '+R2(h)+' 0q'+R2(h*.5)+' '+R2(amp)+' '+R2(h)+' 0" fill="none" stroke="'+color+'" stroke-width="'+w+'" stroke-linecap="round" opacity="'+(op||1)+'"/>';
 }
-/* кавайное личико */
+/* 泻邪胁邪泄薪芯械 谢懈褔懈泻芯 */
 function kawaiiFace(cx,cy,mood,sc,inkCol){
   sc=sc||1;
   var ink=inkCol||'#2a1620';
@@ -510,7 +510,7 @@ function crownG(cx,cy,s){
     '<circle cx="0" cy="-16.4" r="2.3" fill="#fff6c0" stroke="'+INK2+'" stroke-width="1"/>'+
     '<circle cx="-7" cy="-3" r="1.5" fill="#ff2f7d"/><circle cx="7" cy="-3" r="1.5" fill="#2fb6ff"/></g>';
 }
-/* рисовая поверхность с зёрнышками */
+/* 褉懈褋芯胁邪褟 锌芯胁械褉褏薪芯褋褌褜 褋 蟹褢褉薪褘褕泻邪屑懈 */
 function riceTop(cx,cy,r,sw){
   sw=sw||2.3;
   var o=CC(cx,cy,r,'#fffdf5',ST(INK,sw));
@@ -522,7 +522,7 @@ function riceTop(cx,cy,r,sw){
   }
   return o;
 }
-/* начинки */
+/* 薪邪褔懈薪泻懈 */
 function filling(k,fr,cx,cy){
   var o='',i,a;
   switch(k){
@@ -598,7 +598,7 @@ function filling(k,fr,cx,cy){
   }
   return o;
 }
-/* украшения сверху */
+/* 褍泻褉邪褕械薪懈褟 褋胁械褉褏褍 */
 var TOPP={
   sesameW:function(R){
     var s=R/38,p=[[-22,-26,-30],[-7,-32,8],[11,-29,24],[25,-19,42],[-27,-12,64],[27,-11,84],[1,-15,0]],o='';
@@ -815,7 +815,7 @@ function rollInner(l){
 }
 function rollSVG(l){return SVGS(rollInner(l));}
 
-/* ---------- СЕТЫ: лаковая бенто-коробка ---------- */
+/* ---------- 小袝孝蝎: 谢邪泻芯胁邪褟 斜械薪褌芯-泻芯褉芯斜泻邪 ---------- */
 function petal(x,y,s,c){
   var o='';
   for(var i=0;i<5;i++){
@@ -925,13 +925,13 @@ function artSVG(l){
 }
 function iconHTML(l){return artSVG(l);}
 /* ============================================================
-   ЛОГИКА И ЭКОНОМИКА — без изменений
+   袥袨袚袠袣袗 袠 协袣袨袧袨袦袠袣袗 鈥� 斜械蟹 懈蟹屑械薪械薪懈泄
    ============================================================ */
-var NAMES=['Маки мини','Хосомаки огурец','Хосомаки лосось','Каппа маки','Тунец маки','Филадельфия лайт','Калифорния классик','Унаги маки','Филадельфия','Канада','Аляска','Бонито ролл','Дракон','Ролл с креветкой','Спайси лосось','Запечённый с угрём','Радуга','Темпура ролл','РЭ-спешл','Легендарный РЭ','Сет «Классика»','Сет «Оригами»','Сет «Сакура»','Сет «Восход»','Сет «Токио»','Сет «Фудзи»','Сет «Гейша»','Сет «Сёгун»','Сет «Императорский»','Сет «ИМПЕРИЯ ВКУСА 👑»'];
-var PREDS=['Год будет сытым: главный поток приедет с курьером.','Мандарин, съеденный в полночь, сработает лучше бизнес-плана.','Ваши идеи дозреют к февралю  — как ролл в холодильнике.','Кто-то сделает вам предложение. Возможно, съесть последний ролл.','Финансовый поток наберёт обороты  — держите соус наготове.','Вас ждёт приятно тёплый год: как запечённый ролл из духовки.','Не бойтесь перемен: даже васаби бывает к месту.','Ваше терпение окупится. С процентами. И с икрой.','Год обещает быть хрустящим снаружи и нежным внутри.','Смелые решения в августе приведут к большим свежим новинкам.','Звёзды советуют: заказывайте сет  — на одного это жадность, на двоих  — мудрость.','Ваше «нет» кому-то не понравится. Ваше «да»  — вам.','Ваши планы на 2027-й лучше, чем вы о них думаете.','Скоро вам улыбнётся удача. Улыбнитесь в ответ  — не растеряйте.','Всё, что откладывалось «на потом», созреет в этом году.','Берегите время: его меньше, чем роллов в сете «Империя».','Ваши таланты заметят. Возможно, даже по достоинству.','Год воды и риса: всё уляжется, если не мешать.','Ждите приятную новость в конверте. Или в коробке с роллами.','Ваше чувство юмора спасёт вас минимум трижды.','Долгая дорога окажется короче с хорошей компанией и закусками.','Кто-то ищет повод вам написать. Дайте повод.','Ваши сбережения приумножатся. Хотя бы на ролл.','Новая привычка закрепится к весне. Выберите вкусную.','Судьба подготовила вам сюрприз. Без перца чили.','Ваш пункт назначения  — там, где пахнет свежими роллами.','Смелость этого года окупится спокойствием следующего.','Ваши мечты уже стоят в очереди на исполнение.','Не отказывайте себе в маленьких радостях: они и есть счастье.','2027-й будет вашим годом. Осталось дойти до него в хорошем настроении.'];
+var NAMES=['袦邪泻懈 屑懈薪懈','啸芯褋芯屑邪泻懈 芯谐褍褉械褑','啸芯褋芯屑邪泻懈 谢芯褋芯褋褜','袣邪锌锌邪 屑邪泻懈','孝褍薪械褑 屑邪泻懈','肖懈谢邪写械谢褜褎懈褟 谢邪泄褌','袣邪谢懈褎芯褉薪懈褟 泻谢邪褋褋懈泻','校薪邪谐懈 屑邪泻懈','肖懈谢邪写械谢褜褎懈褟','袣邪薪邪写邪','袗谢褟褋泻邪','袘芯薪懈褌芯 褉芯谢谢','袛褉邪泻芯薪','袪芯谢谢 褋 泻褉械胁械褌泻芯泄','小锌邪泄褋懈 谢芯褋芯褋褜','袟邪锌械褔褢薪薪褘泄 褋 褍谐褉褢屑','袪邪写褍谐邪','孝械屑锌褍褉邪 褉芯谢谢','袪协-褋锌械褕谢','袥械谐械薪写邪褉薪褘泄 袪协','小械褌 芦袣谢邪褋褋懈泻邪禄','小械褌 芦袨褉懈谐邪屑懈禄','小械褌 芦小邪泻褍褉邪禄','小械褌 芦袙芯褋褏芯写禄','小械褌 芦孝芯泻懈芯禄','小械褌 芦肖褍写蟹懈禄','小械褌 芦袚械泄褕邪禄','小械褌 芦小褢谐褍薪禄','小械褌 芦袠屑锌械褉邪褌芯褉褋泻懈泄禄','小械褌 芦袠袦袩袝袪袠携 袙袣校小袗 馃憫禄'];
+var PREDS=['袚芯写 斜褍写械褌 褋褘褌褘屑: 谐谢邪胁薪褘泄 锌芯褌芯泻 锌褉懈械写械褌 褋 泻褍褉褜械褉芯屑.','袦邪薪写邪褉懈薪, 褋褗械写械薪薪褘泄 胁 锌芯谢薪芯褔褜, 褋褉邪斜芯褌邪械褌 谢褍褔褕械 斜懈蟹薪械褋-锌谢邪薪邪.','袙邪褕懈 懈写械懈 写芯蟹褉械褞褌 泻 褎械胁褉邪谢褞  鈥� 泻邪泻 褉芯谢谢 胁 褏芯谢芯写懈谢褜薪懈泻械.','袣褌芯-褌芯 褋写械谢邪械褌 胁邪屑 锌褉械写谢芯卸械薪懈械. 袙芯蟹屑芯卸薪芯, 褋褗械褋褌褜 锌芯褋谢械写薪懈泄 褉芯谢谢.','肖懈薪邪薪褋芯胁褘泄 锌芯褌芯泻 薪邪斜械褉褢褌 芯斜芯褉芯褌褘  鈥� 写械褉卸懈褌械 褋芯褍褋 薪邪谐芯褌芯胁械.','袙邪褋 卸写褢褌 锌褉懈褟褌薪芯 褌褢锌谢褘泄 谐芯写: 泻邪泻 蟹邪锌械褔褢薪薪褘泄 褉芯谢谢 懈蟹 写褍褏芯胁泻懈.','袧械 斜芯泄褌械褋褜 锌械褉械屑械薪: 写邪卸械 胁邪褋邪斜懈 斜褘胁邪械褌 泻 屑械褋褌褍.','袙邪褕械 褌械褉锌械薪懈械 芯泻褍锌懈褌褋褟. 小 锌褉芯褑械薪褌邪屑懈. 袠 褋 懈泻褉芯泄.','袚芯写 芯斜械褖邪械褌 斜褘褌褜 褏褉褍褋褌褟褖懈屑 褋薪邪褉褍卸懈 懈 薪械卸薪褘屑 胁薪褍褌褉懈.','小屑械谢褘械 褉械褕械薪懈褟 胁 邪胁谐褍褋褌械 锌褉懈胁械写褍褌 泻 斜芯谢褜褕懈屑 褋胁械卸懈屑 薪芯胁懈薪泻邪屑.','袟胁褢蟹写褘 褋芯胁械褌褍褞褌: 蟹邪泻邪蟹褘胁邪泄褌械 褋械褌  鈥� 薪邪 芯写薪芯谐芯 褝褌芯 卸邪写薪芯褋褌褜, 薪邪 写胁芯懈褏  鈥� 屑褍写褉芯褋褌褜.','袙邪褕械 芦薪械褌禄 泻芯屑褍-褌芯 薪械 锌芯薪褉邪胁懈褌褋褟. 袙邪褕械 芦写邪禄  鈥� 胁邪屑.','袙邪褕懈 锌谢邪薪褘 薪邪 2027-泄 谢褍褔褕械, 褔械屑 胁褘 芯 薪懈褏 写褍屑邪械褌械.','小泻芯褉芯 胁邪屑 褍谢褘斜薪褢褌褋褟 褍写邪褔邪. 校谢褘斜薪懈褌械褋褜 胁 芯褌胁械褌  鈥� 薪械 褉邪褋褌械褉褟泄褌械.','袙褋褢, 褔褌芯 芯褌泻谢邪写褘胁邪谢芯褋褜 芦薪邪 锌芯褌芯屑禄, 褋芯蟹褉械械褌 胁 褝褌芯屑 谐芯写褍.','袘械褉械谐懈褌械 胁褉械屑褟: 械谐芯 屑械薪褜褕械, 褔械屑 褉芯谢谢芯胁 胁 褋械褌械 芦袠屑锌械褉懈褟禄.','袙邪褕懈 褌邪谢邪薪褌褘 蟹邪屑械褌褟褌. 袙芯蟹屑芯卸薪芯, 写邪卸械 锌芯 写芯褋褌芯懈薪褋褌胁褍.','袚芯写 胁芯写褘 懈 褉懈褋邪: 胁褋褢 褍谢褟卸械褌褋褟, 械褋谢懈 薪械 屑械褕邪褌褜.','袞写懈褌械 锌褉懈褟褌薪褍褞 薪芯胁芯褋褌褜 胁 泻芯薪胁械褉褌械. 袠谢懈 胁 泻芯褉芯斜泻械 褋 褉芯谢谢邪屑懈.','袙邪褕械 褔褍胁褋褌胁芯 褞屑芯褉邪 褋锌邪褋褢褌 胁邪褋 屑懈薪懈屑褍屑 褌褉懈卸写褘.','袛芯谢谐邪褟 写芯褉芯谐邪 芯泻邪卸械褌褋褟 泻芯褉芯褔械 褋 褏芯褉芯褕械泄 泻芯屑锌邪薪懈械泄 懈 蟹邪泻褍褋泻邪屑懈.','袣褌芯-褌芯 懈褖械褌 锌芯胁芯写 胁邪屑 薪邪锌懈褋邪褌褜. 袛邪泄褌械 锌芯胁芯写.','袙邪褕懈 褋斜械褉械卸械薪懈褟 锌褉懈褍屑薪芯卸邪褌褋褟. 啸芯褌褟 斜褘 薪邪 褉芯谢谢.','袧芯胁邪褟 锌褉懈胁褘褔泻邪 蟹邪泻褉械锌懈褌褋褟 泻 胁械褋薪械. 袙褘斜械褉懈褌械 胁泻褍褋薪褍褞.','小褍写褜斜邪 锌芯写谐芯褌芯胁懈谢邪 胁邪屑 褋褞褉锌褉懈蟹. 袘械蟹 锌械褉褑邪 褔懈谢懈.','袙邪褕 锌褍薪泻褌 薪邪蟹薪邪褔械薪懈褟  鈥� 褌邪屑, 谐写械 锌邪褏薪械褌 褋胁械卸懈屑懈 褉芯谢谢邪屑懈.','小屑械谢芯褋褌褜 褝褌芯谐芯 谐芯写邪 芯泻褍锌懈褌褋褟 褋锌芯泻芯泄褋褌胁懈械屑 褋谢械写褍褞褖械谐芯.','袙邪褕懈 屑械褔褌褘 褍卸械 褋褌芯褟褌 胁 芯褔械褉械写懈 薪邪 懈褋锌芯谢薪械薪懈械.','袧械 芯褌泻邪蟹褘胁邪泄褌械 褋械斜械 胁 屑邪谢械薪褜泻懈褏 褉邪写芯褋褌褟褏: 芯薪懈 懈 械褋褌褜 褋褔邪褋褌褜械.','2027-泄 斜褍写械褌 胁邪褕懈屑 谐芯写芯屑. 袨褋褌邪谢芯褋褜 写芯泄褌懈 写芯 薪械谐芯 胁 褏芯褉芯褕械屑 薪邪褋褌褉芯械薪懈懈.'];
 var RATE=0.012,GROW=2.35,INC=1.1,PMAX=30,LMAX=30,KEY='re_empire_v4';
 function VAL(l){return Math.round(15*Math.pow(GROW,l-1));}
-function fmt(n){n=Math.round(n);if(n<1e4)return String(n);var u=[' тыс',' млн',' млрд',' трлн',' квдр',' квнт'];var i=-1;while(n>=1e3&&i<u.length-1){n/=1e3;i++;}return (n<100?n.toFixed(1):Math.round(n)).toString().replace('.',',')+u[i];}
+function fmt(n){n=Math.round(n);if(n<1e4)return String(n);var u=[' 褌褘褋',' 屑谢薪',' 屑谢褉写',' 褌褉谢薪',' 泻胁写褉',' 泻胁薪褌'];var i=-1;while(n>=1e3&&i<u.length-1){n/=1e3;i++;}return (n<100?n.toFixed(1):Math.round(n)).toString().replace('.',',')+u[i];}
 function coinSVG(){return '<svg class="coinI" viewBox="0 0 20 20" width="1em" height="1em" style="vertical-align:-.12em;margin-left:2px"><circle cx="10" cy="10" r="8.8" fill="#ffcf4d"/><circle cx="10" cy="10" r="8.8" fill="none" stroke="#8a5c0e" stroke-width="1.8"/><circle cx="10" cy="10" r="5.6" fill="none" stroke="#ffe08a" stroke-width="1.6"/><circle cx="7.4" cy="6.8" r="1.6" fill="#fff6cf"/><path d="M10 7.4v5.6" stroke="#b0720c" stroke-width="1.8" stroke-linecap="round"/></svg>';}
 function curPrice(l){return Math.round(VAL(l)*Math.pow(INC,s.bought[l-1]));}
 function pMult(i){return 1+0.1*s.pl[i].up;}
@@ -947,10 +947,10 @@ function isLocked(l){return l>1&&!s.seen[l-2];}
 function emptyPlates(){var a=[];for(var i=0;i<25;i++)if(s.pl[i].u&&!s.pl[i].r)a.push(i);return a;}
 function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
 function msToMid(){var n=new Date(),m=new Date(n);m.setHours(24,0,0,0);return m-n;}
-function timerTxt(){var ms=msToMid(),h=Math.floor(ms/36e5),m2=Math.floor(ms%36e5/6e4);return 'Новый через '+h+' ч '+m2+' мин';}
+function timerTxt(){var ms=msToMid(),h=Math.floor(ms/36e5),m2=Math.floor(ms%36e5/6e4);return '袧芯胁褘泄 褔械褉械蟹 '+h+' 褔 '+m2+' 屑懈薪';}
 function fresh(){var pl=[];for(var i=0;i<25;i++)pl.push({u:i<9,r:0,up:0});pl[0].r=1;pl[1].r=1;pl[2].r=1;
 var seen=[];for(i=0;i<30;i++)seen.push(false);seen[0]=true;var bought=[];for(i=0;i<30;i++)bought.push(0);
-return {v:4,c:30,pl:pl,seen:seen,bought:bought,best:1,sau:0,kit:0,sell:false,sel:1,daily:'',predI:Math.floor(Math.random()*30),wheel:'',spun:false};}
+return {v:4,c:1000,pl:pl,seen:seen,bought:bought,best:1,sau:0,kit:0,sell:false,sel:1,daily:'',predI:Math.floor(Math.random()*30),wheel:'',spun:false};}
 var s=null;
 function load(){try{var r=localStorage.getItem(KEY);if(r){s=JSON.parse(r);if(!s.bought||s.bought.length!==30){var f=fresh();s.bought=f.bought;}if(!s.pl||s.pl.length!==25)s=fresh();}else s=fresh();}catch(e){s=fresh();}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
@@ -959,7 +959,7 @@ function fromCode(str){try{var o=JSON.parse(decodeURIComponent(escape(atob(str.t
 load();
 
 /* ============================================================
-   ЭКРАН: СТОЛ
+   协袣袪袗袧: 小孝袨袥
    ============================================================ */
 var board=document.getElementById('board');
 var dragLayer=document.getElementById('dragLayer');
@@ -1049,7 +1049,7 @@ function renderBoard(){
     if(p.r>r0&&r0>0){merged=i;}
     if(p.r)slot.innerHTML=iconHTML(p.r);else slot.innerHTML='';
     var mul=el.children[1];
-    if(mul)mul.textContent=p.up?('×'+(1+0.1*p.up).toFixed(1)):'';
+    if(mul)mul.textContent=p.up?('脳'+(1+0.1*p.up).toFixed(1)):'';
     if(p.r&&r0===0)popFx(el);
     else if(p.r&&r0>0&&p.r>r0)mergeFx(el);
     prevR[i]=p.r;prevU[i]=u1;
@@ -1068,7 +1068,7 @@ function floatTxt(i,txt){
 }
 function vibrate(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
 
-/* ---------- слияние / перемещение ---------- */
+/* ---------- 褋谢懈褟薪懈械 / 锌械褉械屑械褖械薪懈械 ---------- */
 var sel=-1;
 function doMerge(from,to){
   var a=s.pl[from].r,b=s.pl[to].r;
@@ -1094,13 +1094,13 @@ function moveRoll(from,to){
 }
 function tapPlate(i){
   var p=s.pl[i];
-  if(!p.u){toast('Эта тарелка ещё закрыта — купите её в магазине');return;}
+  if(!p.u){toast('协褌邪 褌邪褉械谢泻邪 械褖褢 蟹邪泻褉褘褌邪 鈥� 泻褍锌懈褌械 械褢 胁 屑邪谐邪蟹懈薪械');return;}
   if(s.sell){
     if(p.r){var gain=Math.round(VAL(p.r)*0.25);s.c+=gain;p.r=0;floatTxt(i,'+'+fmt(gain)+coinSVG());renderAll();save();}
-    else toast('Здесь нечего продавать');
+    else toast('袟写械褋褜 薪械褔械谐芯 锌褉芯写邪胁邪褌褜');
     return;
   }
-  if(!p.r){toast('Пустая тарелка — купите ролл в магазине или перетащите свой');return;}
+  if(!p.r){toast('袩褍褋褌邪褟 褌邪褉械谢泻邪 鈥� 泻褍锌懈褌械 褉芯谢谢 胁 屑邪谐邪蟹懈薪械 懈谢懈 锌械褉械褌邪褖懈褌械 褋胁芯泄');return;}
   if(sel===-1){sel=i;}
   else if(sel===i){sel=-1;}
   else{
@@ -1110,7 +1110,7 @@ function tapPlate(i){
 }
 
 /* ============================================================
-   ПЕРЕТАСКИВАНИЕ РОЛЛОВ ПАЛЬЦЕМ
+   袩袝袪袝孝袗小袣袠袙袗袧袠袝 袪袨袥袥袨袙 袩袗袥鞋笑袝袦
    ============================================================ */
 var dg={on:false,from:-1,ghost:null,moved:false,sx:0,sy:0,lastX:0,lastY:0,target:-1,pid:null,w:0,h:0,tilt:0,bx:0,by:0};
 function plateIdxFromPoint(x,y){
@@ -1216,7 +1216,7 @@ function endDrag(ev){
   var tcx=tEl.left+tEl.width/2,tcy=tEl.top+tEl.height/2;
   if(!s.pl[t].u){
     killGhost(tcx,tcy,.6);
-    toast('Тарелка закрыта — откройте её в магазине');
+    toast('孝邪褉械谢泻邪 蟹邪泻褉褘褌邪 鈥� 芯褌泻褉芯泄褌械 械褢 胁 屑邪谐邪蟹懈薪械');
     renderAll();save();
     return;
   }
@@ -1262,7 +1262,7 @@ window.addEventListener('blur',function(){
 });
 
 /* ============================================================
-   ЛЕНТА ПОКУПКИ
+   袥袝袧孝袗 袩袨袣校袩袣袠
    ============================================================ */
 var cardEls=[],prevBought={},pos=1,track=null,cardW=0,CARD_GAP=6;
 function buildCards(){
@@ -1303,9 +1303,9 @@ function renderCards(){
     if(el._sig===sig)continue;
     el._sig=sig;
     el.innerHTML='<div class="cic">'+iconHTML(l)+'</div>'+
-      '<div class="cnm">'+(lk?'Закрыто':NAMES[l-1])+'</div>'+
-      '<div class="cpr">'+(lk?'🔒':fmt(pr)+coinSVG())+'</div>'+
-      '<div class="lock'+(lk?'':' off')+'">🔒<small>открой мержем</small></div>';
+      '<div class="cnm">'+(lk?'袟邪泻褉褘褌芯':NAMES[l-1])+'</div>'+
+      '<div class="cpr">'+(lk?'馃敀':fmt(pr)+coinSVG())+'</div>'+
+      '<div class="lock'+(lk?'':' off')+'">馃敀<small>芯褌泻褉芯泄 屑械褉卸械屑</small></div>';
     if(wasBought)cardBuyFx(el);
   }
 }
@@ -1349,45 +1349,45 @@ document.getElementById('nextBtn').addEventListener('click',function(){move(1);}
 })();
 function tryBuy(l){
   var lk=isLocked(l),pr=curPrice(l);
-  if(lk){toast('Сначала откройте этот вид мержем!');return;}
-  if(s.c<pr){toast('Не хватает монет '+coinSVG());return;}
-  var ep=emptyPlates();if(!ep.length){toast('Нет свободных тарелок!');return;}
+  if(lk){toast('小薪邪褔邪谢邪 芯褌泻褉芯泄褌械 褝褌芯褌 胁懈写 屑械褉卸械屑!');return;}
+  if(s.c<pr){toast('袧械 褏胁邪褌邪械褌 屑芯薪械褌 '+coinSVG());return;}
+  var ep=emptyPlates();if(!ep.length){toast('袧械褌 褋胁芯斜芯写薪褘褏 褌邪褉械谢芯泻!');return;}
   s.c-=pr;s.bought[l-1]++;s.pl[ep[0]].r=l;s.seen[l-1]=true;if(l>s.best)s.best=l;renderAll();save();
 }
 
 /* ============================================================
-   МАГАЗИН
+   袦袗袚袗袟袠袧
    ============================================================ */
 function renderShop(){
   var ps=document.getElementById('plateShop');var h='';
   for(var i=0;i<25;i++){
     var p=s.pl[i];var up=p.up,mm=(1+0.1*up).toFixed(1);
-    if(!p.u){h+='<div class="pUp locked"><div class="m">🔒</div><div class="c">откроется</div></div>';continue;}
-    if(up>=PMAX){h+='<div class="pUp maxed"><div class="m">×'+mm+'</div><div class="c">МАКС</div></div>';continue;}
+    if(!p.u){h+='<div class="pUp locked"><div class="m">馃敀</div><div class="c">芯褌泻褉芯械褌褋褟</div></div>';continue;}
+    if(up>=PMAX){h+='<div class="pUp maxed"><div class="m">脳'+mm+'</div><div class="c">袦袗袣小</div></div>';continue;}
     var c=upCost(i);var can=s.c>=c;
-    h+='<div class="pUp'+(can?'':' no')+'" data-i="'+i+'"><div class="m">×'+mm+'</div><div class="c">×'+(1+0.1*(up+1)).toFixed(1)+'<br>'+fmt(c)+'</div></div>';
+    h+='<div class="pUp'+(can?'':' no')+'" data-i="'+i+'"><div class="m">脳'+mm+'</div><div class="c">脳'+(1+0.1*(up+1)).toFixed(1)+'<br>'+fmt(c)+'</div></div>';
   }
   ps.innerHTML=h;
   var eb=document.getElementById('expBtn');var ec=expCost();var un=unCount();
-  if(un>=25){eb.textContent='Стол расширен полностью';eb.disabled=true;}
-  else{eb.innerHTML='Купить тарелку — '+fmt(ec)+coinSVG();eb.disabled=s.c<ec;}
-  var sb=document.getElementById('sauBtn');sb.innerHTML='Улучшить соус — '+fmt(sauCost())+coinSVG();sb.disabled=s.c<sauCost();
-  document.getElementById('sauLvl').textContent='ур. '+s.sau;
-  var kb=document.getElementById('kitBtn');kb.innerHTML='Улучшить кухню — '+fmt(kitCost())+coinSVG();kb.disabled=s.c<kitCost();
-  document.getElementById('kitLvl').textContent='ур. '+s.kit;
+  if(un>=25){eb.textContent='小褌芯谢 褉邪褋褕懈褉械薪 锌芯谢薪芯褋褌褜褞';eb.disabled=true;}
+  else{eb.innerHTML='袣褍锌懈褌褜 褌邪褉械谢泻褍 鈥� '+fmt(ec)+coinSVG();eb.disabled=s.c<ec;}
+  var sb=document.getElementById('sauBtn');sb.innerHTML='校谢褍褔褕懈褌褜 褋芯褍褋 鈥� '+fmt(sauCost())+coinSVG();sb.disabled=s.c<sauCost();
+  document.getElementById('sauLvl').textContent='褍褉. '+s.sau;
+  var kb=document.getElementById('kitBtn');kb.innerHTML='校谢褍褔褕懈褌褜 泻褍褏薪褞 鈥� '+fmt(kitCost())+coinSVG();kb.disabled=s.c<kitCost();
+  document.getElementById('kitLvl').textContent='褍褉. '+s.kit;
 }
 document.getElementById('plateShop').addEventListener('click',function(e){
   var t=e.target.closest('.pUp');if(!t||!t.dataset.i)return;
   var i=+t.dataset.i;var p=s.pl[i];if(!p||!p.u||p.up>=PMAX)return;
-  var c=upCost(i);if(s.c<c){toast('Не хватает монет '+coinSVG());return;}
+  var c=upCost(i);if(s.c<c){toast('袧械 褏胁邪褌邪械褌 屑芯薪械褌 '+coinSVG());return;}
   s.c-=c;p.up++;renderAll();save();
 });
-document.getElementById('expBtn').addEventListener('click',function(){var c=expCost();if(unCount()>=25)return;if(s.c<c){toast('Не хватает монет '+coinSVG());return;}s.c-=c;for(var i=0;i<25;i++){if(!s.pl[i].u){s.pl[i].u=true;break;}}renderAll();save();});
-document.getElementById('sauBtn').addEventListener('click',function(){var c=sauCost();if(s.c<c){toast('Не хватает монет '+coinSVG());return;}s.c-=c;s.sau++;renderAll();save();});
-document.getElementById('kitBtn').addEventListener('click',function(){var c=kitCost();if(s.c<c){toast('Не хватает монет '+coinSVG());return;}s.c-=c;s.kit++;renderAll();save();});
+document.getElementById('expBtn').addEventListener('click',function(){var c=expCost();if(unCount()>=25)return;if(s.c<c){toast('袧械 褏胁邪褌邪械褌 屑芯薪械褌 '+coinSVG());return;}s.c-=c;for(var i=0;i<25;i++){if(!s.pl[i].u){s.pl[i].u=true;break;}}renderAll();save();});
+document.getElementById('sauBtn').addEventListener('click',function(){var c=sauCost();if(s.c<c){toast('袧械 褏胁邪褌邪械褌 屑芯薪械褌 '+coinSVG());return;}s.c-=c;s.sau++;renderAll();save();});
+document.getElementById('kitBtn').addEventListener('click',function(){var c=kitCost();if(s.c<c){toast('袧械 褏胁邪褌邪械褌 屑芯薪械褌 '+coinSVG());return;}s.c-=c;s.kit++;renderAll();save();});
 
 /* ============================================================
-   КОЛЛЕКЦИЯ
+   袣袨袥袥袝袣笑袠携
    ============================================================ */
 var collEls=[],prevSeen=[];
 function buildColl(){
@@ -1423,14 +1423,14 @@ function renderColl(){
   document.getElementById('collCnt').textContent=cnt+'/30';
   document.getElementById('collBar').style.width=(cnt/30*100)+'%';
 }
-document.getElementById('copySave').addEventListener('click',function(){var ta=document.getElementById('saveTa');ta.style.display='block';ta.value=code();showModal('💾 Код сохранения','Скопируйте текст ниже и сохраните в заметках:');ta.focus();ta.select();try{document.execCommand('copy');}catch(e){}});
-document.getElementById('loadSave').addEventListener('click',function(){var ta=document.getElementById('saveTa');ta.style.display='block';ta.value='';ta.dataset.load='1';showModal('💾 Загрузка прогресса','Вставьте код и нажмите ОК:');});
+document.getElementById('copySave').addEventListener('click',function(){var ta=document.getElementById('saveTa');ta.style.display='block';ta.value=code();showModal('馃捑 袣芯写 褋芯褏褉邪薪械薪懈褟','小泻芯锌懈褉褍泄褌械 褌械泻褋褌 薪懈卸械 懈 褋芯褏褉邪薪懈褌械 胁 蟹邪屑械褌泻邪褏:');ta.focus();ta.select();try{document.execCommand('copy');}catch(e){}});
+document.getElementById('loadSave').addEventListener('click',function(){var ta=document.getElementById('saveTa');ta.style.display='block';ta.value='';ta.dataset.load='1';showModal('馃捑 袟邪谐褉褍蟹泻邪 锌褉芯谐褉械褋褋邪','袙褋褌邪胁褜褌械 泻芯写 懈 薪邪卸屑懈褌械 袨袣:');});
 document.getElementById('modalOk').addEventListener('click',function(){
   var ta=document.getElementById('saveTa');
-  if(ta.style.display!=='none'&&ta.dataset.load==='1'&&ta.value.trim()){if(fromCode(ta.value)){toast('Прогресс загружен!');}else{toast('Код не распознан — проверьте текст');}}
+  if(ta.style.display!=='none'&&ta.dataset.load==='1'&&ta.value.trim()){if(fromCode(ta.value)){toast('袩褉芯谐褉械褋褋 蟹邪谐褉褍卸械薪!');}else{toast('袣芯写 薪械 褉邪褋锌芯蟹薪邪薪 鈥� 锌褉芯胁械褉褜褌械 褌械泻褋褌');}}
   ta.dataset.load='';ta.style.display='none';document.getElementById('overlay').classList.remove('show');renderAll();save();
 });
-document.getElementById('resetSave').addEventListener('click',function(){if(confirm('Сбросить весь прогресс? Это нельзя отменить.')){localStorage.removeItem(KEY);s=fresh();sel=-1;cardEls.forEach(function(e){e._sig=null;});collEls.forEach(function(e){e._sig=null;});prevSeen=[];renderAll();save();}});
+document.getElementById('resetSave').addEventListener('click',function(){if(confirm('小斜褉芯褋懈褌褜 胁械褋褜 锌褉芯谐褉械褋褋? 协褌芯 薪械谢褜蟹褟 芯褌屑械薪懈褌褜.')){localStorage.removeItem(KEY);s=fresh();sel=-1;cardEls.forEach(function(e){e._sig=null;});collEls.forEach(function(e){e._sig=null;});prevSeen=[];renderAll();save();}});
 function showModal(t,body){
   document.getElementById('modalTitle').textContent=t;
   document.getElementById('modalBody').innerHTML=body;
@@ -1442,7 +1442,7 @@ function toast(t){
 }
 
 /* ============================================================
-   РОЛЛ ДНЯ
+   袪袨袥袥 袛袧携
    ============================================================ */
 function renderDaily(){
   var taken=s.daily===today();var l=giftLevel();
@@ -1450,7 +1450,7 @@ function renderDaily(){
   dr.innerHTML=iconHTML(l);
   var b=document.getElementById('dailyBtn');
   b.disabled=taken;
-  b.textContent=taken?'Ролл уже забран — приходите завтра':'Взять ролл палочками 🥢';
+  b.textContent=taken?'袪芯谢谢 褍卸械 蟹邪斜褉邪薪 鈥� 锌褉懈褏芯写懈褌械 蟹邪胁褌褉邪':'袙蟹褟褌褜 褉芯谢谢 锌邪谢芯褔泻邪屑懈 馃ア';
   var dot=document.getElementById('dotDaily');if(dot)dot.classList.toggle('on',!taken);
   document.getElementById('dailyTimer').textContent=timerTxt();
 }
@@ -1462,9 +1462,9 @@ document.getElementById('dailyBtn').addEventListener('click',function(){
   setTimeout(function(){
     var coins=Math.max(15,Math.round(50*ipm()));s.c+=coins;
     var ep=emptyPlates();if(ep.length){s.pl[ep[0]].r=l;s.seen[l-1]=true;if(l>s.best)s.best=l;}
-    var giftTxt=ep.length?' и ролл «'+NAMES[l-1]+'» на стол!':' (стол полон — ролл не поместился)';
+    var giftTxt=ep.length?' 懈 褉芯谢谢 芦'+NAMES[l-1]+'禄 薪邪 褋褌芯谢!':' (褋褌芯谢 锌芯谢芯薪 鈥� 褉芯谢谢 薪械 锌芯屑械褋褌懈谢褋褟)';
     var paper=document.getElementById('paper');
-    paper.innerHTML='<b>🥠 Предсказание на 2027 год:</b><br>'+PREDS[s.predI]+'<br><br><b>+'+fmt(coins)+coinSVG()+'</b>'+giftTxt;
+    paper.innerHTML='<b>馃 袩褉械写褋泻邪蟹邪薪懈械 薪邪 2027 谐芯写:</b><br>'+PREDS[s.predI]+'<br><br><b>+'+fmt(coins)+coinSVG()+'</b>'+giftTxt;
     paper.classList.add('on');
     document.getElementById('chop').classList.remove('on');dr.classList.remove('up');
     confetti(10);
@@ -1473,9 +1473,9 @@ document.getElementById('dailyBtn').addEventListener('click',function(){
 });
 
 /* ============================================================
-   КОЛЕСО ФОРТУНЫ
+   袣袨袥袝小袨 肖袨袪孝校袧蝎
    ============================================================ */
-var SECT=[{t:'coins',m:30,lbl:'30×'},{t:'coins',m:80,lbl:'80×'},{t:'roll',lbl:'РОЛЛ'},{t:'coins',m:200,lbl:'200×'},{t:'jack',lbl:'ДЖЕКПОТ'},{t:'coins',m:120,lbl:'120×'},{t:'coll',lbl:'КОЛЛ.'},{t:'coins',m:50,lbl:'50×'}];
+var SECT=[{t:'coins',m:30,lbl:'30脳'},{t:'coins',m:80,lbl:'80脳'},{t:'roll',lbl:'袪袨袥袥'},{t:'coins',m:200,lbl:'200脳'},{t:'jack',lbl:'袛袞袝袣袩袨孝'},{t:'coins',m:120,lbl:'120脳'},{t:'coll',lbl:'袣袨袥袥.'},{t:'coins',m:50,lbl:'50脳'}];
 var SECTC=['#ff3f7f','#2fb6ff','#ffc93c','#25d0a0','#ff7a1f','#a15cff','#ff9d5c','#7ce04a'];
 var SECTT=['#ffffff','#062a3d','#3d2200','#03301f','#ffffff','#ffffff','#3d1a00','#0a2a06'];
 function coinFaceSVG(){
@@ -1518,7 +1518,7 @@ function drawWheel(){
     ctx.fillStyle=SECTT[j];
     ctx.font='900 36px "Segoe UI Rounded",system-ui,-apple-system,sans-serif';
     ctx.fillText(SECT[j].lbl,RSEG-30,0);
-    if(SECT[j].t==='coins'){ctx.font='800 21px "Segoe UI Rounded",system-ui,-apple-system,sans-serif';ctx.globalAlpha=.8;ctx.fillText('монет',RSEG-30,30);}
+    if(SECT[j].t==='coins'){ctx.font='800 21px "Segoe UI Rounded",system-ui,-apple-system,sans-serif';ctx.globalAlpha=.8;ctx.fillText('屑芯薪械褌',RSEG-30,30);}
     ctx.restore();
   }
   ctx.beginPath();ctx.arc(CX,CY,96,0,7);ctx.fillStyle='#2a1230';ctx.fill();
@@ -1529,7 +1529,7 @@ function renderWheel(){
   var used=s.spun&&s.wheel===today();
   var b=document.getElementById('spinBtn');
   b.disabled=used&&!spinning;
-  b.textContent=used?'Приходите завтра':'Крутить колесо 🎡';
+  b.textContent=used?'袩褉懈褏芯写懈褌械 蟹邪胁褌褉邪':'袣褉褍褌懈褌褜 泻芯谢械褋芯 馃帯';
   var dot=document.getElementById('dotWheel');if(dot)dot.classList.toggle('on',!used);
   document.getElementById('wheelTimer').textContent=timerTxt();
   if(!spinning)drawWheel();
@@ -1537,7 +1537,7 @@ function renderWheel(){
 var spinning=false,ang=0;
 document.getElementById('spinBtn').addEventListener('click',function(){
   if(spinning)return;
-  if(s.spun&&s.wheel===today()){toast('Колесо уже крутилось сегодня');return;}
+  if(s.spun&&s.wheel===today()){toast('袣芯谢械褋芯 褍卸械 泻褉褍褌懈谢芯褋褜 褋械谐芯写薪褟');return;}
   spinning=true;s.spun=true;s.wheel=today();
   document.getElementById('wheelWrap').classList.add('spin');
   var idx=Math.floor(Math.random()*8);
@@ -1576,21 +1576,21 @@ function confetti(n){
 }
 function award(idx){
   var sec=SECT[idx];var msg='';
-  if(sec.t==='coins'){var coins=Math.max(5,Math.round(ipm()*sec.m));s.c+=coins;msg='+'+fmt(coins)+' монет! '+coinSVG();}
+  if(sec.t==='coins'){var coins=Math.max(5,Math.round(ipm()*sec.m));s.c+=coins;msg='+'+fmt(coins)+' 屑芯薪械褌! '+coinSVG();}
   else if(sec.t==='roll'||sec.t==='coll'){
     var l=giftLevel();
     if(sec.t==='coll'){var unseen=-1;for(var k=1;k<=30;k++)if(!s.seen[k-1]&&k<=s.best+2){unseen=k;break;}if(unseen>0)l=unseen;}
     var ep=emptyPlates();
-    if(ep.length){s.pl[ep[0]].r=l;s.seen[l-1]=true;if(l>s.best)s.best=l;msg='Ролл «'+NAMES[l-1]+'» — на тарелку! 🍣';}
-    else msg='Стол полон! Приз: ролл «'+NAMES[l-1]+'» не поместился';
+    if(ep.length){s.pl[ep[0]].r=l;s.seen[l-1]=true;if(l>s.best)s.best=l;msg='袪芯谢谢 芦'+NAMES[l-1]+'禄 鈥� 薪邪 褌邪褉械谢泻褍! 馃崳';}
+    else msg='小褌芯谢 锌芯谢芯薪! 袩褉懈蟹: 褉芯谢谢 芦'+NAMES[l-1]+'禄 薪械 锌芯屑械褋褌懈谢褋褟';
   }
-  else if(sec.t==='jack'){var j=Math.max(100,Math.round(ipm()*1500));s.c+=j;msg='ДЖЕКПОТ! +'+fmt(j)+' монет! 🎉';}
+  else if(sec.t==='jack'){var j=Math.max(100,Math.round(ipm()*1500));s.c+=j;msg='袛袞袝袣袩袨孝! +'+fmt(j)+' 屑芯薪械褌! 馃帀';}
   confetti(sec.t==='jack'?26:14);
-  showModal('🎡 Ваш выигрыш',msg);renderAll();save();
+  showModal('馃帯 袙邪褕 胁褘懈谐褉褘褕',msg);renderAll();save();
 }
 
 /* ============================================================
-   НАВИГАЦИЯ, РАЗМЕРЫ, СТАРТ
+   袧袗袙袠袚袗笑袠携, 袪袗袟袦袝袪蝎, 小孝袗袪孝
    ============================================================ */
 var navBtns=document.querySelectorAll('nav button');
 function switchScreen(id){
@@ -1617,21 +1617,21 @@ function fitBoard(){
 }
 var sellBtnEl=document.getElementById('sellBtn');
 function paintSell(){
-  sellBtnEl.textContent=s.sell?'🗑 Продажа: вкл':'🗑 Продажа: выкл';
+  sellBtnEl.textContent=s.sell?'馃棏 袩褉芯写邪卸邪: 胁泻谢':'馃棏 袩褉芯写邪卸邪: 胁褘泻谢';
   sellBtnEl.classList.toggle('sellOn',!!s.sell);
 }
 sellBtnEl.addEventListener('click',function(){s.sell=!s.sell;sel=-1;paintSell();renderBoard();});
 function renderAll(){
   var coinsEl=document.getElementById('coins');
   coinsEl.innerHTML=fmt(s.c)+coinSVG();
-  document.getElementById('ipm').textContent='доход: '+fmt(ipm())+'/мин';
+  document.getElementById('ipm').textContent='写芯褏芯写: '+fmt(ipm())+'/屑懈薪';
   renderBoard();renderCards();renderDaily();renderWheel();
   paintSell();
   if(document.getElementById('scShop').classList.contains('on'))renderShop();
   if(document.getElementById('scColl').classList.contains('on'))renderColl();
 }
 
-/* полный экран */
+/* 锌芯谢薪褘泄 褝泻褉邪薪 */
 document.getElementById('fsBtn').addEventListener('click',function(){
   var el=document.documentElement;
   if(document.fullscreenElement){if(document.exitFullscreen)document.exitFullscreen();}
@@ -1639,17 +1639,17 @@ document.getElementById('fsBtn').addEventListener('click',function(){
   else if(el.webkitRequestFullscreen)el.webkitRequestFullscreen();
 });
 
-/* доход */
+/* 写芯褏芯写 */
 setInterval(function(){
   var inc=ipm()/60;if(inc>0){s.c+=inc;}
   document.getElementById('coins').innerHTML=fmt(s.c)+coinSVG();
-  document.getElementById('ipm').textContent='доход: '+fmt(ipm())+'/мин';
+  document.getElementById('ipm').textContent='写芯褏芯写: '+fmt(ipm())+'/屑懈薪';
 },1000);
 setInterval(function(){renderDaily();renderWheel();},30000);
 window.addEventListener('resize',function(){renderBoard();fitBoard();if(!spinning)drawWheel();});
 window.addEventListener('orientationchange',function(){setTimeout(function(){renderBoard();fitBoard();if(!spinning)drawWheel();},260);});
 
-/* хаб колеса */
+/* 褏邪斜 泻芯谢械褋邪 */
 (function(){
   var wrap=document.getElementById('wheelWrap');
   var hub=document.createElement('div');
@@ -1658,7 +1658,7 @@ window.addEventListener('orientationchange',function(){setTimeout(function(){ren
   wrap.appendChild(hub);
 })();
 
-/* декор стартового экрана */
+/* 写械泻芯褉 褋褌邪褉褌芯胁芯谐芯 褝泻褉邪薪邪 */
 (function(){
   var decs=document.querySelectorAll('.deco');
   for(var d=0;d<decs.length;d++){
@@ -1668,7 +1668,7 @@ window.addEventListener('orientationchange',function(){setTimeout(function(){ren
   }
 })();
 
-/* стартовый экран */
+/* 褋褌邪褉褌芯胁褘泄 褝泻褉邪薪 */
 function boardIntro(){
   for(var i=0;i<25;i++){
     if(!s.pl[i].r)continue;
@@ -1687,7 +1687,7 @@ document.getElementById('startBtn').addEventListener('click',function(){
   },540);
 });
 
-/* инициализация */
+/* 懈薪懈褑懈邪谢懈蟹邪褑懈褟 */
 buildCards();buildColl();
 for(var pb=0;pb<30;pb++){prevBought[pb]=s.bought[pb];prevSeen[pb]=s.seen[pb];}
 for(var pi=0;pi<25;pi++){prevR[pi]=s.pl[pi].r;prevU[pi]=s.pl[pi].u?1:0;}
