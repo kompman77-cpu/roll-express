@@ -436,6 +436,7 @@ nav button .dot.on{display:block}
   </div></div>
 </div>
 <script>
+
 'use strict';
 /* ============================================================
    АРТ: 20 роллов + 10 сетов — «дорогой кавай» на тёмном столе
@@ -1058,6 +1059,7 @@ function renderBoard(){
 }
 /* ---------- слияние / перемещение ---------- */
 var sel=-1;
+function vibrate(ms){try{if(navigator.vibrate)navigator.vibrate(ms);}catch(e){}}
 function doMerge(from,to){
   var a=s.pl[from].r,b=s.pl[to].r;
   if(!a||a!==b)return false;
@@ -1207,15 +1209,18 @@ function endDrag(ev){
     renderAll();save();
     return;
   }
-  if(s.pl[t].r===s.pl[from].r&&s.pl[t].r>0){
-    noFly=true;
-    killGhost(tcx,tcy,.5);
-    doMerge(from,t);
-  }else{
-    killGhost(tcx,tcy,.95);
-    moveRoll(from,t);
+  try{
+    if(s.pl[t].r===s.pl[from].r&&s.pl[t].r>0){
+      noFly=true;
+      killGhost(tcx,tcy,.5);
+      doMerge(from,t);
+    }else{
+      killGhost(tcx,tcy,.95);
+      moveRoll(from,t);
+    }
+  }finally{
+    renderAll();save();
   }
-  renderAll();save();
 }
 board.addEventListener('pointerdown',function(e){
   if(e.pointerType==='mouse'&&e.button!==0)return;
