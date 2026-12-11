@@ -1424,7 +1424,7 @@ document.getElementById('modalOk').addEventListener('click',function(){
   if(ta.style.display!=='none'&&ta.dataset.load==='1'&&ta.value.trim()){if(fromCode(ta.value)){toast('Прогресс загружен!');}else{toast('Код не распознан — проверьте текст');}}
   ta.dataset.load='';ta.style.display='none';document.getElementById('overlay').classList.remove('show');renderAll();save();
 });
-document.getElementById('resetSave').addEventListener('click',function(){if(confirm('Сбросить весь прогресс? Это нельзя отменить.')){localStorage.removeItem(KEY);s=fresh();sel=-1;cardEls.forEach(function(e){e._sig=null;});collEls.forEach(function(e){e._sig=null;});prevSeen=[];renderAll();save();}});
+var rstArm=0;document.getElementById('resetSave').addEventListener('click',function(){var b=this;if(Date.now()<rstArm){rstArm=0;b.textContent='Сбросить прогресс';localStorage.removeItem(KEY);s=fresh();sel=-1;cardEls.forEach(function(e){e._sig=null;});collEls.forEach(function(e){e._sig=null;});prevSeen=[];renderAll();save();}else{rstArm=Date.now()+4000;b.textContent='Сбросить весь прогресс? Это нельзя отменить.';setTimeout(function(){if(Date.now()>=rstArm){rstArm=0;b.textContent='Сбросить прогресс';}},4100);}});
 function showModal(t,body){
   document.getElementById('modalTitle').textContent=t;
   document.getElementById('modalBody').innerHTML=body;
